@@ -1,15 +1,31 @@
-# Niramayam Yoga Website
+# Niramayam - Yoga Website
+# About
+Niramayam is a static yoga and wellness website built using HTML, CSS, JavaScript, and Bootstrap. The website was created to provide information about yoga, promote a healthy lifestyle, and keep users updated about upcoming yoga events through a simple and responsive design.
 
-A static website for Niramayam, built with HTML, CSS, JavaScript, Bootstrap, and local media assets.
+# Features
+* Responsive design for desktop and mobile devices
+* Information about yoga and its benefits
+* Upcoming yoga events
+* Clean and easy-to-navigate interface
+* Image gallery using local media assets
 
-## Project Files
+# Technologies Used
+* HTML
+* CSS
+* JavaScript
+* Bootstrap
 
-- `index.html` - main website page
-- `style.css` - custom styles
-- `script.js` - custom JavaScript
-- `js/` - vendor JavaScript files
-- Image and video files - website media assets
+# How to Run
+1. Download or clone this repository.
+2. Open the project folder.
+3. Double-click `index.html` or open it in your web browser.
 
-## How To View
+# Future Improvements
+* Add an online registration form for events
+* Connect with a backend database
+* Add user authentication
+* Include more interactive features
 
-Open `index.html` in a browser.
+# Author
+**Sakshi Yadav**
+B.Tech Computer Science Engineering (3rd Year)
